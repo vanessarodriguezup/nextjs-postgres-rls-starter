@@ -37,7 +37,7 @@ export function getProject(
   });
 }
 
-export function createProject(
+export async function createProject(
   ctx: TenantContext,
   input: ProjectInput,
   opts: Options = {},
@@ -56,7 +56,7 @@ export function createProject(
 }
 
 /** Returns null when the project does not exist in the active tenant. */
-export function updateProject(
+export async function updateProject(
   ctx: TenantContext,
   id: string,
   input: ProjectInput,
@@ -78,7 +78,7 @@ export function updateProject(
 }
 
 /** Returns false when nothing was deleted (unknown id or other tenant). */
-export function deleteProject(
+export async function deleteProject(
   ctx: TenantContext,
   id: string,
   opts: Options = {},
